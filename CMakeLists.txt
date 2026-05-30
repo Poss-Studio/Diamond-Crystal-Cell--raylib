@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.20)
+set(CMAKE_CXX_COMPILER "clang++")
+set(SOURCES src/main.cpp)
+project(demo)
+add_executable(main ${SOURCES})
+target_link_libraries(main PRIVATE raylib m)
